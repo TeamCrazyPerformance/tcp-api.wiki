@@ -17,3 +17,44 @@
 
 
 ---
+### 특정 게시글 조회  
+
+#### URI
+
+```
+ GET   /api/articles/:articleId 
+```
+
+#### Response
+
+```
+200 : Ok
+{
+    "article": {
+        "id": "number",
+        "author": {
+            "id": "string",
+            "github": "string",
+            "username": "string",
+            "avatar": "string"
+        },
+        "title": "string",
+        "contents": "string",
+        "commentCount": "number",
+        "viewCount": "number",
+        "createdAt": "Date",
+        "updatedAt": "Date"
+    }
+}
+
+```
+
+```
+401 : Unauthorized
+{}
+```
+
+```
+404 : NotFound
+{}
+```
