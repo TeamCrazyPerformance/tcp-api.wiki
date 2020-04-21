@@ -11,8 +11,8 @@
 | DELETE  | /api/articles/:articleId | 게시글 삭제 |
 | PATCH   | /api/articles/:articleId  | 공지글 반영 |
 | POST    | /api/articles/:articleId/comment  | 댓글 작성 |
-| PATCH   | /api/articles/:articleId/comment/:commentId | 댓글 수정 |
-| DELETE  | /api/articles/:articleId/comment/:commentId | 댓글 삭제 |
+| PATCH   | /api/articles/:articleId/comments/:commentId | 댓글 수정 |
+| DELETE  | /api/articles/:articleId/comments/:commentId | 댓글 삭제 |
 | GET   | /api/articles?users="ooop0422@gmail.com"    | 내가 쓴 게시글 목록 조회 |
 
 
